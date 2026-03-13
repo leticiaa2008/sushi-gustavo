@@ -85,7 +85,7 @@
           Sushi
         </button>
 
-        <button data-cat="Temakis"
+        <button data-cat="temakis"
           class="snap-start px-4 py-1 rounded-full bg-primary text-white font-bold text-sm btn-cat">
           Temaki
         </button>
@@ -95,175 +95,524 @@
           Bebidas
         </button>
 
-        <button data-cat="Sobremesas"
+        <button data-cat="sobremesas"
           class="snap-start px-4 py-1 rounded-full bg-primary text-white font-bold text-sm btn-cat">
           Sobremesas
         </button>
 
       </nav>
 
-       <div id="cat-sushis" class="categoria-conteudo-hidden">
+      <div id="cat-sushis" class="categoria-conteudo">
             <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Sushis e Combinados</div>
 
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+            <div
+                class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
 
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Combinado Sushi', 73.00, '1 Temaki Filadélfia, 10 Uramakis e 10 Sashimis', './images/sushi_spicy.png', 's_1')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/sushi_spicy.png" alt="Combinado Sushi"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Combinado Sushi</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 73,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_1', 'Combinado Sushi', 73.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Combinado Sushi', 73.00, '1 Temaki Filadélfia, 10 Uramakis e 10 Sashimis', './images/sushi_spicy.png', 's_1')">
                 </div>
 
-        
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
 
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Hot Dog Sushi', 37.00, '1 Hot Dog Filadélfia, salmão e cream cheease', './images/hot_dog.webp', 's_2')">
-                    </div>
+                <!-- Imagem -->
+                <img src="./images/sushi_spicy.png" alt="Combinado Sushi"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
 
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/hot_dog.webp" alt="Hot Dog Sushi"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Hot Dog Sushi</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 37,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_2', 'Hot Dog Sushi', 37.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Combinado Sushi</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 73,00</p>
                 </div>
 
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_1', 'Combinado Sushi', 73.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
 
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+            <div
+                class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
 
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Combinado Sushi Maçaricado', 87.00, '10 Niguiris, 10 Uramakis e 10 Sashimis', './images/sushi_atum.png', 's_3')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/sushi_atum.png" alt="Combinado Sushi"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Combinado Sushi Maçaricado</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 87,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_3', 'Combinado Sushi Maçaricado', 87.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Hot Dog Sushi', 37.00, '1 Hot Dog Filadélfia, salmão e cream cheease', './images/hot_dog.webp', 's_2')">
                 </div>
 
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
 
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+                <!-- Imagem -->
+                <img src="./images/hot_dog.webp" alt="Hot Dog Sushi"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
 
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Combinado Camarão e Sashimis', 75.00, '10 Sushis de camarão, 10 Uramakis Filadélfia e 10 Sashimis', './images/sushi_camarao.png', 's_4')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/sushi_camarao.png" alt="Combinado Camarão e Sashimis"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Combinado Camarão e Sashimis</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 75,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_4', 'Combinado Camarão e Sashimis', 75.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Hot Dog Sushi</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 37,00</p>
                 </div>
 
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_2', 'Hot Dog Sushi', 37.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+
+            <div
+                class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Combinado Sushi Maçaricado', 87.00, '10 Niguiris, 10 Uramakis e 10 Sashimis', './images/sushi_atum.png', 's_3')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/sushi_atum.png" alt="Combinado Sushi"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Combinado Sushi Maçaricado</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 87,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_3', 'Combinado Sushi Maçaricado', 87.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+
+            <div
+                class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Combinado Camarão e Sashimis', 75.00, '10 Sushis de camarão, 10 Uramakis Filadélfia e 10 Sashimis', './images/sushi_camarao.png', 's_4')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/sushi_camarao.png" alt="Combinado Camarão e Sashimis"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Combinado Camarão e Sashimis</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 75,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_4', 'Combinado Camarão e Sashimis', 75.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+      </div>
+
+      <div id="cat-bebidas" class="categoria-conteudo hidden">
+            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Bebidas</div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Suco Natural', 14.00, 'Sabores: Laranja, Limonada, Melancia, Morango e Maracujá', './images/suco_laranja.png', 's_5')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/suco_laranja.png" alt="Suco Natural"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Suco Natural</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 14,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_5', 'Suco Natural', 14.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Refrigerante', 8.00, 'Lata 350ml', './images/coca_cola.png', 's_6')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/coca_cola.png" alt="Refrigerante"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Refrigerante</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 8,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_6', 'Refrigerante', 8.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Água', 4.00, 'Garrafa 500ml', './images/agua_mineral.png', 's_7')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/agua_mineral.png" alt="Água"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Água</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 4,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_7', 'Água', 4.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Cerveja', 12.00, 'Garrafa 500ml', './images/heineken.png', 's_8')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/heineken.png" alt="Cerveja"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Cerveja</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 12,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_8', 'Cerveja', 12.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+      </div>
+
+      <div id="cat-temakis" class="categoria-conteudo hidden">
+            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Temakis</div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Temaki Filadélfia', 28.00, 'Salmão, cream cheese e cebolinha', './images/temakifila.webp', 's_9')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/temakifila.webp" alt="Temaki Filadélfia"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Temaki Filadélfia</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 28,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_9', 'Temaki Filadélfia', 28.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Temaki Salmão', 26.00, 'Salmão, cream cheese e cebolinha', './images/temaki_salmao.webp', 's_10')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/temaki_salmao.webp" alt="Temaki Salmão"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Temaki Salmão</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 26,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_10', 'Temaki Salmão', 26.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Temaki Hot', 30.00, 'Salmão empanado, cream cheese e molho especial', './images/temakihot.webp', 's_11')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/temakihot.webp" alt="Temaki Hot"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Temaki Hot</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 30,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_11', 'Temaki Hot', 30.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+      </div>
+
+      <div id="cat-sobremesas" class="categoria-conteudo hidden">
+            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Sobremesas</div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Hot Banana com Chocolate', 18.00, ' Banana empanada com calda de chocolate', './images/hotroll_banana.png', 's_12')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/hotroll_banana.png" alt="Hot Banana com Chocolate"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Hot Banana com Chocolate</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 18,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_12', 'Hot Banana com Chocolate', 18.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Harumaki Doce', 16.00, 'Rolinho frito recheado com chocolate', './images/harumaki.webp', 's_13')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/harumaki.webp" alt="Harumaki Doce"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Harumaki Doce</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 16,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_13', 'Harumaki Doce', 16.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+
+            <div class="bg-white rounded-[20px] p-3 shadow-sm border border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
+
+                <!-- NOVO: Div invisível que cobre o card inteiro.
+                     Ao clicar em qualquer lugar (exceto botões),
+                     chama a função abrirModalDetalhes() -->
+                <div class="absolute inset-0 z-0 cursor-pointer"
+                    onclick="abrirModalDetalhes('Mousse de Maracujá', 14.00, 'Mousse cremoso com calda especial', './images/mousse.webp', 's_14')">
+                </div>
+
+                <!-- Botão Favorito -->
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                </button>
+
+                <!-- Imagem -->
+                <img src="./images/mousse.webp" alt="Mousse de Maracujá"
+                    class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
+
+                <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
+                    <h4 class="font-bold text-dark text-sm leading-tight">Mousse de Maracujá</h4>
+                    <p class="text-primary font-black text-lg leading-none mt-1">R$ 14,00</p>
+                </div>
+
+                <!-- Botao Adicionar -->
+                <button onclick="adicionarItem('s_14', 'Mousse de Maracujá', 14.00)"
+                    class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
+                    shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
+                    Adicionar ao Carrinho
+                </button>
+            </div>
+      </div>
 
       <!--categoria: sushi-->
       <!-- <div id="cat-sushis" class="categoria-conteudo"> 
@@ -318,168 +667,7 @@
 
       </div> -->
 
-       <div id="cat-bebidas" class="categoria-conteudo-hidden">
-            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Bebidas</div>
-
-      <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Suco Natural', 14.00, 'Sabores: Laranja, Limonada, Melancia, Morango e Maracujá', './images/suco_laranja.png', 's_5')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/suco_laranja.png" alt="Suco Natural"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Suco Natural</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 14,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_5', 'Suco Natural', 14.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
       
-      <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Refrigerante', 8.00, 'Lata 350ml', './images/coca_cola.png', 's_6')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/coca_cola.png" alt="Refrigerante"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Refrigerante</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 8,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_6', 'Refrigerante', 8.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-       <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Água', 4.00, 'Garrafa 500ml', './images/agua_mineral.png', 's_7')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/agua_mineral.png" alt="Água"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Água</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 4,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_7', 'Água', 4.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Cerveja', 12.00, 'Garrafa 500ml', './images/heineken.png', 's_8')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/heineken.png" alt="Cerveja"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Cerveja</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 12,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_8', 'Cerveja', 12.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-
-
 
       <!-- categoria bebidas-->
       <!-- <div id="cat-bebidas" class="categoria-conteudo hidden">
@@ -526,339 +714,7 @@
 
       </div> -->
 
-      <div id="cat-temakis" class="categoria-conteudo-hidden">
-            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Temakis</div>
-
-       <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Temaki Filadélfia', 28.00, 'Salmão, cream cheese e cebolinha', './images/temakifila.webp', 's_9')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/temakifila.webp" alt="Temaki Filadélfia"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Temaki Filadélfia</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 28,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_9', 'Temaki Filadélfia', 28.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Temaki Salmão', 26.00, 'Salmão, cream cheese e cebolinha', './images/temaki_salmao.webp', 's_10')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/temaki_salmao.webp" alt="Temaki Salmão"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Temaki Salmão</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 26,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_10', 'Temaki Salmão', 26.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Temaki Hot', 30.00, 'Salmão empanado, cream cheese e molho especial', './images/temakihot.webp', 's_11')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/temakihot.webp" alt="Temaki Hot"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Temaki Hot</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 30,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_11', 'Temaki Hot', 30.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-
-
-
-      <!-- categoria temaki -->
-      <!-- <div id="cat-Temakis" class="categoria-conteudo hidden">
-
-        <h3 class="text-primary text-xl font-semibold mb-4">
-          Temaki
-        </h3>
-
-        <div class="space-y-6 mb-10">
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Temaki Filadélfia</span>
-              <span class="text-primary">R$ 28,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Salmão, cream cheese e cebolinha
-            </p>
-          </div>
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Temaki Salmão</span>
-              <span class="text-primary">R$ 26,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Salmão fresco e arroz temperado
-            </p>
-          </div>
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Temaki Hot</span>
-              <span class="text-primary">R$ 30,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Salmão empanado, cream cheese e molho especial
-            </p>
-          </div>
-
-        </div>
-
-      </div> -->
-
-
-
-      <div id="cat-sobremesas" class="categoria-conteudo-hidden">
-            <div class="text-left text-dark font-extrabold text-[22px] mt-8 mb-4 ">Sobremesas</div>
-
-       <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Hot Banana com Chocolate', 18.00, ' Banana empanada com calda de chocolate', './images/hotroll_banana.png', 's_12')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/hotroll_banana.png" alt="Hot Banana com Chocolate"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Hot Banana com Chocolate</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 18,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_12', 'Hot Banana com Chocolate', 18.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Harumaki Doce', 16.00, 'Rolinho frito recheado com chocolate', './images/harumaki.webp', 's_13')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/harumaki.webp" alt="Harumaki Doce"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Harumaki Doce</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 16,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_13', 'Harumaki Doce', 16.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-
-        <div id="cat-sushis" class="categoria-conteudo">
-        <div
-                    class="bg-white rounded-[20px] p-3 shadow-sm border
-                     border-gray-100 relative flex flex-col hover:shadow-md transition-shadow group">
-
-                    <!-- NOVO: Div invisível que cobre o card inteiro.
-                         Ao clicar em qualquer lugar (exceto botões),
-                         chama a função abrirModalDetalhes() -->
-                    <div class="absolute inset-0 z-0 cursor-pointer"
-                        onclick="abrirModalDetalhes('Mousse de Maracujá', 14.00, 'Mousse cremoso com calda especial', './images/mousse.webp', 's_14')">
-                    </div>
-
-                    <!-- Botão Favorito -->
-                    <button class="absolute top-3 right-3 text-gray-300 hover:text-primary transition-colors z-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
-                            stroke="currentColor" class="w-5 h-5">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                        </svg>
-                    </button>
-
-                    <!-- Imagem -->
-                    <img src="./images/mousse.webp" alt="Mousse de Maracujá"
-                        class="w-full h-24 object-contain mb-2 mt-2 transition-transform duration-300 drop-shadow-sm group-hover:scale-105 pointer-events-none relative z-10">
-
-                    <div class="text-left w-full mt-auto relative z-10 pointer-events-none">
-                        <h4 class="font-bold text-dark text-sm leading-tight">Mousse de Maracujá</h4>
-                        <p class="text-primary font-black text-lg leading-none mt-1">R$ 14,00</p>
-                    </div>
-
-                    <!-- Botao Adicionar -->
-                    <button onclick="adicionarItem('s_14', 'Mousse de Maracujá', 14.00)"
-                        class="w-full bg-primary text-white py-2 rounded-xl text-xs font-bold mt-3 
-                        shadow-md hover:bg-red-700 active:scale-95 transition-all z-10 relative">
-                        Adicionar ao Carrinho
-                    </button>
-                </div>
-                </div>
-
-      <!-- categoria sobremesas -->
-      <!-- <div id="cat-Sobremesas" class="categoria-conteudo hidden">
-
-        <h3 class="text-primary text-xl font-semibold mb-4">
-          Sobremesas
-        </h3>
-
-        <div class="space-y-6">
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Hot Banana com Chocolate</span>
-              <span class="text-primary">R$ 18,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Banana empanada com calda de chocolate
-            </p>
-          </div>
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Harumaki Doce</span>
-              <span class="text-primary">R$ 16,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Rolinho frito recheado com chocolate
-            </p>
-          </div>
-
-          <div>
-            <div class="flex justify-between font-bold">
-              <span>Mousse de Maracujá</span>
-              <span class="text-primary">R$ 14,00</span>
-            </div>
-            <p class="text-gray-500 text-sm">
-              Mousse cremoso com calda especial
-            </p>
-          </div>
-
-        </div>
-
-      </div> -->
+      
 
     </section>
   </main>
@@ -966,7 +822,8 @@
 
  <script>
         const botoes = document.querySelectorAll('.btn-cat'); //varre o documento e seleciona qualquer coisa que tenha a classe btn-cat
-        const conteudos = document.querySelectorAll('.categoria-conteudo') //varre conteúdo e seleciona a categoria conteudo
+        // selecionar somente os containers de categoria de nível superior dentro da seção #cardapio
+        const conteudos = document.querySelectorAll('#cardapio > div[id^="cat-"]'); //varre conteúdo e seleciona a categoria conteudo
     
         function mudarCategoria(cat) {
             //mostra apenas a categoria selecionada
@@ -1031,7 +888,7 @@
           });
           //touchcancel se o celular aparecer uma ligação ou notificação popup
           btn.addEventListener('touchcancel', ()=> {
-            btn.classList.remove('sacle-95', 'opacity-80');
+            btn.classList.remove('scale-95', 'opacity-80');
           });
           //click para usuários desktop
           btn.addEventListener('click', ()=>{
@@ -1039,7 +896,9 @@
           })
         });
 
-         const menuBtn = document.getElementById("menu-btn");
+        // garantir estado inicial consistente (mostrar sushis ao abrir)
+        mudarCategoria('sushis');
+   const menuBtn = document.getElementById("menu-btn");
   const menu = document.getElementById("menu");
   const linhas = document.querySelectorAll("#menu-btn .linha");
 
@@ -1099,7 +958,7 @@
             modalDetalhes.classList.remove('opacity-0', 'pointer-events-none');
             setTimeout(() =>{
                 modalDetalhesContent.classList.remove('scale-95');
-                modalDetalhesContent.classList.add('sacle-100');
+                modalDetalhesContent.classList.add('scale-100');
             },10);
         }
 
@@ -1111,6 +970,11 @@
             modalDetalhes.classList.add('opacity-0', 'pointer-events-none');
           }, 300);
         }
+
+        //fechar modal na area 
+        modalDetalhes.addEventListener('click', function (e) {
+          if (e.target === modalDetalhes) fecharModalDetalhes();
+        });
 
   //carrinho
   //array para armazenar itens do carrinho
@@ -1252,6 +1116,49 @@
         itensContainer.appendChild(divItem);
       })
     }
+      //fechar pedido (geolocalização)
+      function fecharPedido(){
+        if (carrinho.length === 0) {
+          const btnPedido = document.getElementById('btn-fechar-pedido');
+          if (!btnPedido) return;
+
+          const btnOriginalText = btnPedido.innerText;
+          btnPedido.innerText = "Buscando localização...";
+
+          navigator.geolocation.getCurrentPosition(
+            //callback de sucesso
+            (posicao) =>{
+              const lat = posicao.coords.latitude;
+              const lng = posicao.coords.longitude;
+
+              btnPedido.innerText = btnOriginalText;
+
+              alert(`Pedido Fechado com Sucesso! 
+              \nSua Localização: ${lat.toFixed(4)}, ${lng.toFixed(4)}
+              \nOs dados do carrinho serão limpos`);
+
+              carrinho = [];
+              fecharModalCarrinho();
+              atualizarCarrinho();
+            },
+            //callback de erro
+            (erro) => {
+              btnPedido.innerText = btnOriginalText;
+              console.error(erro);
+              alert("Não foi possível obter sua localização.");
+              carrinho = [];
+              fecharModalCarrinho();
+              atualizarCarrinho();
+            }
+          );
+        }else {
+          alert(`Pedido Fechado com Sucesso!\n(navegador sem suporte GPS)`);
+          carrinho = [];
+          fecharModalCarrinho();
+          atualizarCarrinho();
+        }
+        inicializarCarrinho();
+      }
 
 
 
